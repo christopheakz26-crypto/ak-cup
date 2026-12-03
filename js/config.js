@@ -11,7 +11,7 @@
  * partagées avec personne.
  */
 window.AKCUP_CONFIG = {
-  API_URL: '',
+  API_URL: 'https://script.google.com/macros/s/AKfycbwLuJLTfiAf43kwnusTct_kKxJXEXiM3vqmsYK8JrVy3TDYpfCm-5kFTLtBKUeWCQr3/exec',
 
   // Nom affiché pour le championnat mis en avant sur l'accueil.
   NOM_CLASSE: 'la classe'
