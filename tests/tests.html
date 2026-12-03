@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Tests · AK Cup</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <main>
+    <h1>Tests de la logique</h1>
+    <p class="chapeau">Les mêmes tests que <code>node tests/run-tests.js</code> (partie logique), exécutés dans ce navigateur. Les tests du serveur Apps Script se lancent avec Node.</p>
+    <div id="resume" class="bandeau info"><strong>En cours</strong>…</div>
+    <pre id="journal" style="white-space:pre-wrap;border:1px solid #111;padding:1rem;font-size:.85rem"></pre>
+  </main>
+  <script src="../js/logic.js"></script>
+  <script src="tests-logique.js"></script>
+  <script>
+    (function () {
+      var journal = document.getElementById('journal');
+      var lignes = [];
+      var r = window.lancerTestsAK(window.AKLogic, function (l) { lignes.push(l); });
+      journal.textContent = lignes.join('\n');
+      var resume = document.getElementById('resume');
+      resume.className = 'bandeau ' + (r.echecs ? 'erreur' : 'succes');
+      resume.innerHTML = '';
+      var s = document.createElement('strong');
+      s.textContent = r.echecs ? 'Échecs' : 'Tout est vert';
+      resume.appendChild(s);
+      resume.appendChild(document.createTextNode(r.reussis + ' test(s) réussi(s), ' + r.echecs + ' échec(s).'));
+    })();
+  </script>
+</body>
+</html>

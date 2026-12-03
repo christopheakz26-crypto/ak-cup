@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Classement, matchs, phases finales et tirages au sort.">
+  <title>Compétition · AK Cup</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="competition">
+  <a class="sr-only" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <div class="entete-haut">
+      <a class="marque" href="index.html">AK Cup</a>
+      <a class="entete-lien" href="creer.html">Créer une compétition</a>
+    </div>
+    <nav class="menu" aria-label="Menu principal">
+      <ul>
+        <li><a data-page="accueil" href="index.html">Accueil</a></li>
+        <li><a data-page="championnats" href="championnats.html">Championnats</a></li>
+        <li><a data-page="tournois" href="tournois.html">Tournois</a></li>
+        <li><a data-page="palmares" href="palmares.html">Palmarès</a></li>
+        <li><a data-page="profils" href="profils.html">Profils</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <div id="bandeaux"></div>
+    <div id="contenu" tabindex="-1">
+      <p class="discret">Chargement…</p>
+      <noscript><div class="bandeau erreur"><strong>JavaScript désactivé</strong>Active JavaScript pour afficher AK Cup.</div></noscript>
+    </div>
+  </main>
+  <footer class="pied">
+    <div class="pied-int">
+      <span>AK Cup · championnats et tournois de jeux vidéo de l’école</span>
+      <a href="admin.html">Administration</a>
+    </div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/demo.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/page-competition.js"></script>
+</body>
+</html>
